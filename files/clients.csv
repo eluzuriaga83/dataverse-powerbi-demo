@@ -1,0 +1,16 @@
+Client Name,Industry,Plan Tier,Start Date,Monthly Hours Purchased
+Client A,Healthcare,Premium,2025-01-01,80
+Client B,Legal,Premium,2025-04-01,80
+Client C,Real Estate,Basic,2025-12-01,20
+Client D,Nonprofit,Basic,2025-02-01,20
+Client E,Retail,Premium,2025-01-01,80
+Client F,Healthcare,Basic,2025-04-01,20
+Client G,Nonprofit,Basic,2025-10-01,20
+Client H,Nonprofit,Basic,2025-04-01,20
+Client I,Nonprofit,Premium,2025-07-01,80
+Client J,Retail,Basic,2025-10-01,20
+Client K,Healthcare,Standard,2025-03-01,40
+Client L,Retail,Premium,2025-06-01,80
+Client M,Real Estate,Standard,2025-04-01,40
+Client N,Healthcare,Standard,2025-02-01,40
+Client O,Healthcare,Standard,2025-06-01,40

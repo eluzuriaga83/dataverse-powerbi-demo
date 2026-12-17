@@ -1,0 +1,301 @@
+Client,Agent,Request Type,Priority,Status,Opened On,Closed On,Hours Spent,Satisfaction
+Maya,Ana,Billing,Low,Closed,2026-03-23,2026-03-26,5.8,4
+Sam,Sam,IT,High,Closed,2026-02-22,2026-02-23,2.0,4
+Priya,Ana,Billing,High,Closed,2026-08-24,2026-08-28,3.9,3
+Omar,Sam,IT,Medium,Closed,2026-10-23,2026-10-24,5.9,3
+Maya,Omar,Scheduling,Medium,Closed,2026-02-21,2026-02-27,2.5,4
+Omar,Priya,IT,Low,Closed,2026-11-28,2026-11-29,3.0,5
+Ana,Priya,IT,Low,Closed,2026-11-24,2026-11-26,5.0,4
+Sam,Sam,IT,Low,Closed,2026-07-25,2026-07-27,4.1,5
+Omar,Grace,HR,High,Closed,2026-11-26,2026-11-28,3.6,4
+Omar,Priya,IT,Low,Closed,2026-10-27,2026-10-31,3.3,4
+Maya,Luis,Billing,High,Open,2026-01-25,,1.4,
+Leo,Grace,HR,High,Closed,2026-11-02,2026-11-06,1.9,5
+Sam,Ana,Billing,Low,Closed,2026-02-28,2026-03-09,2.1,4
+Maya,Maya,Scheduling,High,Closed,2026-08-21,2026-08-23,5.5,5
+Sam,Priya,IT,Low,Closed,2026-11-24,2026-11-26,3.5,4
+Sam,Ana,Billing,Medium,Closed,2026-11-03,2026-11-03,1.8,3
+Luis,Omar,Scheduling,High,Open,2026-10-18,,3.2,
+Maya,Luis,Billing,High,In Progress,2026-09-30,,3.1,
+Omar,Maya,Scheduling,High,Closed,2026-05-16,2026-05-20,2.2,4
+Leo,Sam,IT,Low,Open,2026-08-13,,1.9,
+Omar,Luis,Billing,Low,Closed,2026-06-23,2026-07-02,0.9,4
+Luis,Ana,Billing,High,Closed,2026-04-28,2026-04-28,1.8,4
+Leo,Leo,HR,Medium,Closed,2026-04-20,2026-04-26,1.5,4
+Ana,Luis,Billing,High,Closed,2026-08-09,2026-08-13,4.1,5
+Omar,Luis,Billing,Low,Closed,2026-02-01,2026-02-04,1.5,3
+Omar,Leo,HR,Low,Closed,2026-03-13,2026-03-15,2.9,5
+Luis,Luis,Billing,Low,Closed,2026-01-26,2026-02-04,1.4,3
+Maya,Leo,HR,Medium,Closed,2026-09-04,2026-09-08,0.5,3
+Leo,Grace,HR,Medium,Open,2026-05-16,,2.8,
+Ana,Leo,HR,High,Closed,2026-03-21,2026-03-23,2.2,3
+Ana,Ana,Billing,High,Closed,2026-10-27,2026-11-05,0.9,4
+Luis,Maya,Scheduling,High,Closed,2026-02-05,2026-02-07,1.9,5
+Priya,Ana,Billing,Low,Closed,2026-11-14,2026-11-23,4.2,4
+Leo,Sam,IT,Medium,Closed,2026-05-03,2026-05-04,5.6,4
+Omar,Luis,Billing,High,Closed,2026-01-05,2026-01-06,2.0,3
+Sam,Sam,IT,Medium,Open,2026-02-05,,1.4,
+Ana,Priya,IT,High,Open,2026-11-10,,5.0,
+Maya,Priya,IT,Medium,Open,2026-02-23,,1.1,
+Omar,Luis,Billing,High,Closed,2026-10-11,2026-10-13,2.4,5
+Grace,Priya,IT,Medium,Closed,2026-09-16,2026-09-16,0.7,3
+Leo,Sam,IT,High,Closed,2026-03-08,2026-03-10,4.4,4
+Ana,Ana,Billing,Medium,Closed,2026-02-27,2026-02-28,3.7,5
+Ana,Maya,Scheduling,Medium,Closed,2026-08-09,2026-08-11,1.7,4
+Maya,Omar,Scheduling,Low,Closed,2026-02-22,2026-03-03,5.3,5
+Omar,Maya,Scheduling,Medium,Closed,2026-07-31,2026-08-03,1.4,5
+Leo,Luis,Billing,Low,Open,2026-07-15,,1.6,
+Ana,Leo,HR,High,Closed,2026-06-29,2026-07-01,1.6,4
+Priya,Sam,IT,Medium,Open,2026-05-23,,4.0,
+Priya,Grace,HR,Low,Closed,2026-10-02,2026-10-02,3.7,3
+Sam,Priya,IT,Medium,Closed,2026-01-20,2026-01-24,3.8,4
+Omar,Luis,Billing,Medium,Open,2026-07-17,,0.7,
+Sam,Grace,HR,Medium,Closed,2026-01-01,2026-01-10,0.9,4
+Priya,Sam,IT,High,Closed,2026-11-16,2026-11-17,2.7,4
+Grace,Grace,HR,High,Closed,2026-06-01,2026-06-03,4.6,5
+Ana,Maya,Scheduling,Medium,Closed,2026-11-12,2026-11-16,2.1,5
+Leo,Grace,HR,Medium,Closed,2026-10-24,2026-10-27,4.2,5
+Sam,Leo,HR,Low,Closed,2026-03-28,2026-03-30,5.0,5
+Ana,Omar,Scheduling,Low,Closed,2026-06-08,2026-06-10,1.8,4
+Luis,Leo,HR,Medium,In Progress,2026-11-09,,2.8,
+Ana,Omar,Scheduling,Low,Closed,2026-07-16,2026-07-18,4.8,4
+Leo,Omar,Scheduling,Low,In Progress,2026-04-01,,3.6,
+Sam,Luis,Billing,Medium,Closed,2026-08-22,2026-08-28,3.9,5
+Leo,Grace,HR,Medium,Closed,2026-10-08,2026-10-09,4.6,5
+Leo,Priya,IT,Low,Closed,2026-09-24,2026-09-26,4.4,4
+Maya,Omar,Scheduling,Low,Closed,2026-05-20,2026-05-29,1.8,3
+Leo,Maya,Scheduling,Medium,Closed,2026-04-20,2026-04-24,0.8,4
+Ana,Grace,HR,High,Open,2026-07-19,,2.6,
+Omar,Ana,Billing,Medium,Closed,2026-06-30,2026-07-04,1.7,5
+Maya,Grace,HR,Medium,Closed,2026-09-06,2026-09-09,5.6,5
+Grace,Ana,Billing,Low,Closed,2026-07-21,2026-07-21,5.3,3
+Leo,Maya,Scheduling,Medium,Closed,2026-01-26,2026-01-29,2.4,4
+Grace,Grace,HR,Medium,In Progress,2026-05-23,,5.1,
+Ana,Leo,HR,Medium,In Progress,2026-01-10,,1.7,
+Omar,Luis,Billing,Low,Closed,2026-11-30,2026-11-30,3.9,4
+Omar,Omar,Scheduling,Medium,Closed,2026-03-06,2026-03-07,4.3,5
+Priya,Sam,IT,Low,Closed,2026-03-27,2026-03-28,3.7,4
+Omar,Priya,IT,Low,Closed,2026-10-22,2026-10-26,3.8,5
+Luis,Omar,Scheduling,High,Closed,2026-02-22,2026-02-24,4.8,5
+Sam,Sam,IT,Low,Closed,2026-09-30,2026-10-03,5.2,3
+Maya,Leo,HR,Medium,Closed,2026-02-24,2026-02-27,1.5,5
+Leo,Priya,IT,Medium,In Progress,2026-11-12,,2.9,
+Luis,Priya,IT,Medium,Open,2026-06-15,,5.3,
+Ana,Omar,Scheduling,Medium,Closed,2026-08-26,2026-08-30,5.2,4
+Priya,Maya,Scheduling,High,Closed,2026-09-07,2026-09-09,4.4,4
+Omar,Priya,IT,High,Closed,2026-10-12,2026-10-14,2.7,3
+Ana,Omar,Scheduling,Low,Closed,2026-09-01,2026-09-07,2.1,5
+Sam,Grace,HR,Medium,Closed,2026-05-05,2026-05-08,6.0,5
+Priya,Sam,IT,Medium,In Progress,2026-06-30,,1.9,
+Omar,Luis,Billing,Low,Closed,2026-04-09,2026-04-18,4.6,4
+Priya,Priya,IT,Low,Open,2026-10-29,,5.1,
+Maya,Priya,IT,Medium,Closed,2026-04-27,2026-04-29,0.8,3
+Luis,Ana,Billing,Low,Closed,2026-10-11,2026-10-12,3.7,5
+Priya,Leo,HR,Medium,Closed,2026-09-03,2026-09-04,1.1,3
+Maya,Luis,Billing,High,Closed,2026-07-25,2026-07-25,5.7,4
+Omar,Luis,Billing,High,Closed,2026-05-08,2026-05-12,2.6,5
+Grace,Leo,HR,Medium,Open,2026-06-02,,3.6,
+Luis,Ana,Billing,Low,Open,2026-11-09,,3.9,
+Luis,Priya,IT,Low,Closed,2026-02-11,2026-02-12,0.5,5
+Priya,Leo,HR,High,Closed,2026-11-01,2026-11-01,2.1,4
+Omar,Leo,HR,Medium,Closed,2026-02-06,2026-02-08,1.1,5
+Luis,Omar,Scheduling,Low,Closed,2026-11-28,2026-11-30,1.4,4
+Priya,Priya,IT,Medium,In Progress,2026-11-01,,1.2,
+Leo,Priya,IT,Medium,Open,2026-07-26,,0.9,
+Priya,Ana,Billing,Low,In Progress,2026-08-10,,1.0,
+Leo,Ana,Billing,Medium,Closed,2026-05-18,2026-05-19,1.5,5
+Luis,Grace,HR,Medium,In Progress,2026-11-22,,2.4,
+Grace,Sam,IT,High,Closed,2026-06-14,2026-06-15,3.2,4
+Priya,Grace,HR,Medium,Closed,2026-10-09,2026-10-10,1.1,4
+Ana,Grace,HR,High,In Progress,2026-09-21,,5.3,
+Leo,Leo,HR,High,Closed,2026-07-31,2026-08-09,2.9,4
+Leo,Ana,Billing,High,Closed,2026-04-15,2026-04-16,3.2,4
+Priya,Ana,Billing,High,Closed,2026-11-19,2026-11-21,0.6,4
+Luis,Grace,HR,High,Closed,2026-02-17,2026-02-18,5.1,5
+Leo,Leo,HR,Medium,Closed,2026-05-30,2026-06-01,1.8,5
+Luis,Maya,Scheduling,Medium,Closed,2026-07-16,2026-07-25,4.7,4
+Priya,Grace,HR,Low,Open,2026-06-24,,2.1,
+Leo,Priya,IT,High,Closed,2026-10-28,2026-11-03,3.2,4
+Grace,Sam,IT,Medium,In Progress,2026-10-10,,5.6,
+Ana,Omar,Scheduling,Medium,Closed,2026-05-03,2026-05-05,4.6,5
+Maya,Grace,HR,Medium,Open,2026-07-17,,5.8,
+Sam,Maya,Scheduling,Low,Open,2026-09-15,,5.3,
+Maya,Leo,HR,Medium,Closed,2026-02-21,2026-02-27,5.3,3
+Grace,Maya,Scheduling,High,Closed,2026-02-08,2026-02-10,0.9,4
+Ana,Sam,IT,High,Closed,2026-10-01,2026-10-04,0.9,5
+Grace,Priya,IT,Low,In Progress,2026-04-27,,4.7,
+Ana,Luis,Billing,Medium,Closed,2026-08-16,2026-08-18,4.9,3
+Grace,Priya,IT,High,Closed,2026-07-03,2026-07-04,4.2,4
+Omar,Maya,Scheduling,Medium,Closed,2026-03-29,2026-04-02,5.5,5
+Priya,Maya,Scheduling,High,Closed,2026-04-29,2026-05-01,0.6,5
+Leo,Leo,HR,Medium,Closed,2026-05-28,2026-05-29,5.9,3
+Priya,Priya,IT,Medium,Open,2026-11-24,,5.1,
+Luis,Omar,Scheduling,Low,Open,2026-07-16,,2.6,
+Grace,Sam,IT,Medium,Closed,2026-10-22,2026-10-24,0.5,3
+Priya,Ana,Billing,Low,In Progress,2026-11-07,,3.8,
+Luis,Sam,IT,High,Closed,2026-04-23,2026-04-25,4.1,4
+Luis,Priya,IT,Medium,Closed,2026-08-14,2026-08-17,2.3,4
+Priya,Grace,HR,Low,Closed,2026-03-31,2026-04-09,1.9,4
+Sam,Leo,HR,Low,In Progress,2026-06-01,,3.1,
+Omar,Luis,Billing,High,In Progress,2026-03-14,,4.5,
+Priya,Grace,HR,High,Closed,2026-10-13,2026-10-17,1.2,3
+Omar,Sam,IT,Medium,Closed,2026-05-15,2026-05-18,0.6,3
+Priya,Sam,IT,High,Closed,2026-11-09,2026-11-10,2.7,5
+Priya,Maya,Scheduling,Medium,Open,2026-01-24,,1.1,
+Grace,Omar,Scheduling,High,Closed,2026-10-03,2026-10-09,4.6,4
+Grace,Maya,Scheduling,Medium,Closed,2026-08-01,2026-08-07,0.7,5
+Luis,Sam,IT,High,Closed,2026-04-22,2026-04-24,2.5,4
+Leo,Sam,IT,Low,Closed,2026-02-01,2026-02-03,4.1,3
+Omar,Ana,Billing,Low,In Progress,2026-01-26,,4.8,
+Omar,Omar,Scheduling,High,In Progress,2026-02-05,,1.7,
+Ana,Omar,Scheduling,Medium,In Progress,2026-06-18,,5.2,
+Ana,Maya,Scheduling,Low,Closed,2026-03-08,2026-03-09,0.6,3
+Ana,Omar,Scheduling,Low,Closed,2026-10-29,2026-10-30,4.6,4
+Luis,Luis,Billing,Medium,Closed,2026-02-02,2026-02-05,3.3,5
+Leo,Ana,Billing,Medium,Closed,2026-09-24,2026-09-24,2.8,3
+Leo,Luis,Billing,Low,In Progress,2026-09-09,,5.4,
+Sam,Sam,IT,Medium,Closed,2026-11-08,2026-11-09,6.0,4
+Luis,Priya,IT,High,Closed,2026-08-21,2026-08-25,4.1,3
+Sam,Omar,Scheduling,Medium,Closed,2026-08-09,2026-08-11,2.7,5
+Maya,Luis,Billing,High,Closed,2026-06-10,2026-06-12,5.6,4
+Luis,Luis,Billing,Medium,In Progress,2026-02-16,,1.0,
+Sam,Sam,IT,High,Closed,2026-03-08,2026-03-17,1.2,5
+Ana,Sam,IT,Medium,Open,2026-08-05,,3.8,
+Leo,Sam,IT,Low,Closed,2026-02-23,2026-02-25,5.2,4
+Omar,Sam,IT,Medium,Closed,2026-10-12,2026-10-14,5.1,5
+Priya,Ana,Billing,Low,Open,2026-11-08,,1.5,
+Grace,Priya,IT,Low,Closed,2026-06-23,2026-06-24,1.3,4
+Omar,Ana,Billing,Medium,In Progress,2026-02-16,,2.8,
+Luis,Sam,IT,Low,Closed,2026-03-22,2026-03-25,1.4,5
+Leo,Ana,Billing,Medium,Closed,2026-02-11,2026-02-15,2.0,5
+Leo,Luis,Billing,High,Closed,2026-06-26,2026-06-28,4.2,5
+Omar,Ana,Billing,Medium,Closed,2026-04-23,2026-04-23,5.7,3
+Leo,Maya,Scheduling,High,Closed,2026-05-11,2026-05-12,2.9,3
+Sam,Maya,Scheduling,Low,Closed,2026-07-14,2026-07-16,2.7,5
+Grace,Ana,Billing,High,Closed,2026-08-12,2026-08-13,2.7,4
+Maya,Grace,HR,High,Closed,2026-05-29,2026-05-29,3.0,4
+Grace,Sam,IT,High,Closed,2026-02-15,2026-02-16,2.7,4
+Sam,Luis,Billing,Low,Open,2026-07-22,,2.3,
+Omar,Maya,Scheduling,Medium,Closed,2026-02-09,2026-02-10,2.4,5
+Maya,Maya,Scheduling,High,Closed,2026-05-01,2026-05-03,1.3,4
+Leo,Luis,Billing,Medium,Open,2026-04-01,,4.6,
+Maya,Leo,HR,Medium,Closed,2026-10-17,2026-10-20,0.9,4
+Ana,Leo,HR,Medium,Closed,2026-11-20,2026-11-22,3.3,5
+Priya,Priya,IT,Low,Closed,2026-08-25,2026-08-25,4.0,4
+Ana,Luis,Billing,Medium,Closed,2026-11-11,2026-11-15,5.5,5
+Ana,Omar,Scheduling,Medium,Closed,2026-06-14,2026-06-23,1.1,4
+Omar,Sam,IT,High,Closed,2026-02-13,2026-02-14,2.9,3
+Sam,Leo,HR,Medium,Closed,2026-09-26,2026-09-27,2.6,4
+Sam,Sam,IT,Low,Closed,2026-11-03,2026-11-06,3.6,3
+Luis,Grace,HR,High,Closed,2026-05-26,2026-05-27,4.1,4
+Grace,Sam,IT,Low,Open,2026-06-08,,3.8,
+Luis,Luis,Billing,High,Closed,2026-06-08,2026-06-11,4.2,4
+Sam,Sam,IT,Medium,Closed,2026-01-10,2026-01-11,1.6,4
+Ana,Maya,Scheduling,High,Closed,2026-03-21,2026-03-22,2.4,5
+Maya,Maya,Scheduling,High,Closed,2026-11-02,2026-11-03,2.9,4
+Priya,Grace,HR,High,Closed,2026-07-06,2026-07-08,4.8,5
+Sam,Omar,Scheduling,High,Closed,2026-10-01,2026-10-07,5.7,4
+Grace,Leo,HR,High,In Progress,2026-08-25,,3.4,
+Maya,Maya,Scheduling,Medium,In Progress,2026-04-13,,0.8,
+Luis,Leo,HR,Medium,Closed,2026-07-10,2026-07-11,1.0,5
+Grace,Maya,Scheduling,Low,Closed,2026-05-20,2026-05-29,5.7,4
+Ana,Omar,Scheduling,Medium,Open,2026-08-19,,0.8,
+Omar,Sam,IT,Low,Closed,2026-05-01,2026-05-02,2.3,4
+Ana,Luis,Billing,Medium,Closed,2026-11-29,2026-11-30,5.5,4
+Leo,Leo,HR,Medium,In Progress,2026-03-13,,3.9,
+Grace,Luis,Billing,Low,Closed,2026-01-10,2026-01-11,4.8,5
+Leo,Omar,Scheduling,Low,Closed,2026-06-04,2026-06-06,1.1,5
+Omar,Leo,HR,High,Closed,2026-11-02,2026-11-11,1.3,5
+Grace,Grace,HR,Low,Closed,2026-01-01,2026-01-03,4.2,5
+Luis,Luis,Billing,High,Open,2026-09-26,,3.5,
+Ana,Ana,Billing,High,Open,2026-07-19,,2.6,
+Sam,Sam,IT,Low,In Progress,2026-05-10,,2.4,
+Sam,Luis,Billing,Low,In Progress,2026-10-25,,0.7,
+Maya,Sam,IT,Low,Closed,2026-11-26,2026-12-02,0.8,5
+Ana,Leo,HR,Medium,Closed,2026-01-19,2026-01-19,5.6,4
+Priya,Grace,HR,Medium,Closed,2026-10-06,2026-10-06,5.2,4
+Grace,Ana,Billing,High,Closed,2026-06-19,2026-06-22,2.9,5
+Leo,Grace,HR,High,Open,2026-06-23,,3.2,
+Luis,Priya,IT,Medium,In Progress,2026-02-12,,3.8,
+Sam,Maya,Scheduling,High,Closed,2026-10-07,2026-10-08,2.1,3
+Maya,Leo,HR,High,In Progress,2026-11-05,,2.9,
+Sam,Leo,HR,High,In Progress,2026-01-22,,6.0,
+Ana,Priya,IT,Low,Open,2026-11-24,,4.2,
+Maya,Grace,HR,High,Closed,2026-07-06,2026-07-07,4.2,3
+Sam,Leo,HR,Medium,Closed,2026-01-18,2026-01-20,5.7,4
+Sam,Ana,Billing,Medium,Closed,2026-11-06,2026-11-12,4.7,4
+Omar,Maya,Scheduling,Low,Closed,2026-09-29,2026-10-02,0.6,4
+Priya,Maya,Scheduling,Medium,Closed,2026-09-13,2026-09-22,4.4,3
+Luis,Omar,Scheduling,Low,Closed,2026-11-10,2026-11-16,5.2,4
+Leo,Leo,HR,Low,Open,2026-03-30,,5.0,
+Priya,Sam,IT,Medium,In Progress,2026-06-27,,5.2,
+Maya,Maya,Scheduling,Low,Closed,2026-07-05,2026-07-06,4.8,4
+Maya,Ana,Billing,High,Closed,2026-07-04,2026-07-07,5.4,5
+Grace,Luis,Billing,Medium,Closed,2026-06-08,2026-06-14,5.0,5
+Luis,Luis,Billing,Medium,Open,2026-03-06,,3.1,
+Maya,Sam,IT,Low,Open,2026-03-07,,2.9,
+Maya,Ana,Billing,Medium,Closed,2026-03-05,2026-03-07,5.6,4
+Priya,Omar,Scheduling,Low,Open,2026-06-27,,1.9,
+Maya,Priya,IT,High,Closed,2026-03-06,2026-03-15,5.7,3
+Ana,Maya,Scheduling,Low,Closed,2026-03-29,2026-04-01,0.9,5
+Ana,Priya,IT,Medium,Closed,2026-11-30,2026-12-04,5.4,5
+Leo,Priya,IT,Low,Open,2026-11-25,,4.9,
+Leo,Grace,HR,Medium,Closed,2026-06-02,2026-06-02,3.2,4
+Sam,Omar,Scheduling,Medium,Closed,2026-06-24,2026-06-27,1.2,4
+Leo,Sam,IT,Low,Closed,2026-09-21,2026-09-24,2.0,4
+Grace,Omar,Scheduling,Low,Closed,2026-03-14,2026-03-16,5.8,5
+Sam,Maya,Scheduling,Low,Open,2026-06-17,,4.7,
+Ana,Leo,HR,Low,Closed,2026-09-21,2026-09-23,5.7,5
+Ana,Leo,HR,Medium,Closed,2026-05-04,2026-05-07,3.2,3
+Maya,Leo,HR,Medium,Closed,2026-05-27,2026-05-28,4.5,5
+Omar,Grace,HR,Medium,Closed,2026-07-07,2026-07-07,3.5,5
+Luis,Luis,Billing,Low,Closed,2026-07-17,2026-07-26,5.9,4
+Sam,Grace,HR,High,In Progress,2026-07-11,,5.7,
+Ana,Maya,Scheduling,Low,Closed,2026-04-12,2026-04-16,0.7,5
+Maya,Sam,IT,Medium,Closed,2026-08-31,2026-09-01,5.6,5
+Sam,Sam,IT,High,Closed,2026-03-25,2026-03-27,5.1,5
+Sam,Leo,HR,High,Closed,2026-10-16,2026-10-16,1.1,4
+Leo,Grace,HR,Medium,Closed,2026-10-26,2026-10-26,5.8,5
+Grace,Omar,Scheduling,Low,Closed,2026-01-27,2026-01-28,5.0,5
+Ana,Omar,Scheduling,Medium,Closed,2026-01-17,2026-01-18,2.2,4
+Leo,Maya,Scheduling,High,Closed,2026-07-31,2026-08-04,4.5,5
+Grace,Maya,Scheduling,Medium,Closed,2026-09-23,2026-09-26,5.8,5
+Leo,Leo,HR,Low,Closed,2026-09-30,2026-10-03,5.8,4
+Omar,Priya,IT,High,Closed,2026-10-13,2026-10-15,4.4,4
+Luis,Sam,IT,High,Closed,2026-09-03,2026-09-05,4.2,4
+Maya,Grace,HR,Medium,In Progress,2026-07-22,,0.7,
+Priya,Luis,Billing,High,Open,2026-06-27,,3.1,
+Maya,Omar,Scheduling,Low,Closed,2026-10-03,2026-10-12,3.9,4
+Omar,Omar,Scheduling,Low,Closed,2026-05-05,2026-05-14,1.1,4
+Maya,Sam,IT,Medium,Closed,2026-08-30,2026-08-31,4.1,3
+Priya,Leo,HR,High,Closed,2026-09-02,2026-09-04,0.8,4
+Maya,Luis,Billing,Medium,Closed,2026-11-30,2026-12-09,5.4,3
+Grace,Maya,Scheduling,Medium,Open,2026-01-19,,1.5,
+Priya,Priya,IT,Medium,Closed,2026-01-20,2026-01-21,5.9,4
+Leo,Leo,HR,Medium,Open,2026-03-10,,1.6,
+Maya,Luis,Billing,Low,Closed,2026-06-19,2026-06-25,4.6,4
+Grace,Priya,IT,Medium,Closed,2026-10-18,2026-10-20,3.3,4
+Leo,Luis,Billing,Medium,Closed,2026-07-25,2026-07-26,5.6,4
+Sam,Ana,Billing,Medium,Closed,2026-05-14,2026-05-20,3.7,4
+Luis,Ana,Billing,Medium,Closed,2026-05-14,2026-05-16,2.2,3
+Priya,Grace,HR,High,Open,2026-09-15,,1.1,
+Leo,Priya,IT,Low,Closed,2026-07-08,2026-07-10,3.0,4
+Leo,Sam,IT,High,In Progress,2026-08-01,,4.9,
+Leo,Omar,Scheduling,High,Closed,2026-05-07,2026-05-08,4.4,5
+Omar,Luis,Billing,High,Closed,2026-10-16,2026-10-25,3.5,5
+Leo,Maya,Scheduling,Low,Open,2026-06-17,,4.2,
+Leo,Leo,HR,Low,Open,2026-02-16,,3.0,
+Priya,Grace,HR,High,Closed,2026-08-22,2026-08-31,0.6,5
+Luis,Priya,IT,Low,In Progress,2026-01-02,,2.8,
+Luis,Luis,Billing,Medium,Open,2026-10-05,,0.7,
+Grace,Grace,HR,Medium,In Progress,2026-04-03,,6.0,
+Grace,Grace,HR,Medium,Open,2026-08-18,,0.9,
+Maya,Maya,Scheduling,High,Closed,2026-06-28,2026-07-07,5.9,5
+Leo,Ana,Billing,High,Open,2026-01-12,,4.5,
+Leo,Grace,HR,Medium,Closed,2026-09-30,2026-10-02,1.4,4
+Ana,Omar,Scheduling,Low,Closed,2026-02-27,2026-03-03,1.6,5
+Ana,Luis,Billing,Medium,Closed,2026-11-01,2026-11-01,2.9,4
+Sam,Omar,Scheduling,High,Closed,2026-01-29,2026-01-31,3.8,4
+Omar,Sam,IT,Medium,Closed,2026-05-02,2026-05-03,2.2,5
+Maya,Ana,Billing,High,Open,2026-10-13,,4.2,
+Grace,Leo,HR,High,Open,2026-01-25,,2.3,
