@@ -22,12 +22,12 @@ A project like this would normally take me several days with a new tool. Working
 ## Dashboards
  
 ### Page 1: Service Operations Overview
-![Service Operations Overview](Dashboard1.png)
+![Service Operations Overview](./images/Dashboard1.png)
  
 KPI cards (total requests, open requests, average satisfaction, average days to close), monthly request volume compared with the previous month, and total hours by client. Plan Tier and Request Type slicers filter every visual.
  
 ### Page 2: Agent Performance, 3-Day Service Target
-![Agent Performance](Dashboard2.png)
+![Agent Performance](./images/Dashboard2.png)
  
 Agent scorecard with conditional formatting on % On Target (red below 70%, amber 70-85%, green 85% or more), average days to close by team, and a Team slicer.
  
