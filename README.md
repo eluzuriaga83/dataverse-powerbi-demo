@@ -11,6 +11,8 @@ I built this to learn the Microsoft Power Platform data stack (Dataverse, Power 
 **AI assistance:** I built this in one day with help from an AI assistant (Claude). It generated the sample data, the Python helper scripts and the starting DAX formulas, walked me step by step through implementing the model in Dataverse, and helped me debug issues along the way, such as lookup import errors and choice values arriving as numbers in Power BI. I set up the Dataverse environment, solution and tables, imported the data, cleaned it in Power Query, built the Power BI model, measures and report pages, and wrote up the findings.
  
 A project like this would normally take me several days with a new tool. Working with an AI assistant on debugging and step-by-step guidance made it faster to learn Dataverse and Power BI, and let me focus on understanding how each piece works.
+
+**Report:** [See the dashboard](https://app.powerbi.com/groups/me/reports/226b04ac-c68a-4c91-9efc-a5f4cb58e00e/e5eae470d8cbaeb5d8b2?experience=power-bi)
  
 ## Business questions
  
